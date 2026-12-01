@@ -2,6 +2,12 @@
 
 AngklungBot adalah prototipe robot yang memainkan delapan nada angklung melalui isyarat satu tangan. Webcam menangkap gerakan jari, lalu OpenCV dan MediaPipe mengenali isyaratnya. Program Python mengirim kode nada lewat USB serial ke Arduino Uno, yang mengendalikan aktuator pada kanal relay sesuai nada.
 
+## Status proyek dan demo
+
+Per 1 Desember 2026, robot fisik sudah selesai dirakit. Dalam demo, pemain memilih nada dengan isyarat satu tangan di depan kamera laptop.
+
+[Unduh video demo AngklungBot (MP4, 28 detik)](docs/angklungbot-demo.mp4?raw=true)
+
 ## Coba dengan webcam
 
 Siapkan Python 3.12, webcam, dan desktop yang bisa menampilkan jendela OpenCV. Paket MediaPipe yang dipakai tersedia untuk Windows dan Linux x86-64 serta macOS 11 ke atas. Unduh atau klon repositori ini, lalu buka terminal di folder `AngklungBot`.
